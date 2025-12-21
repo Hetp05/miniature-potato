@@ -1,0 +1,152 @@
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import AccordionContained from "@/components/accordion-contained";
+
+// const tabsName = [
+//   {
+//     name: "Explore",
+//     value: "explore",
+//     content: (
+//       <>
+//         Discover{" "}
+//         <span className="text-foreground font-semibold">fresh ideas</span>,
+//         trending topics, and hidden gems curated just for you. Start exploring
+//         and let your curiosity lead the way!
+//       </>
+//     ),
+//   },
+//   {
+//     name: "Favorites",
+//     value: "favorites",
+//     content: (
+//       <>
+//         All your{" "}
+//         <span className="text-foreground font-semibold">favorites</span> are
+//         saved here. Revisit articles, collections, and moments you love, any
+//         time you want a little inspiration.
+//       </>
+//     ),
+//   },
+//   {
+//     name: "Surprise Me",
+//     value: "surprise",
+//     content: (
+//       <>
+//         <span className="text-foreground font-semibold">Surprise!</span>{" "}
+//         Here&apos;s something unexpected—a fun fact, a quirky tip, or a daily
+//         challenge. Come back for a new surprise every day!
+//       </>
+//     ),
+//   },
+// ];
+
+interface FaqProps {
+  item: {
+    name: string;
+    value: string;
+    content: React.ReactNode;
+    className?: string;
+  }[];
+}
+
+const Faq = ({
+  // [
+    {
+      title: "Products",
+      url: "#",
+      items: [
+        {
+          title: "Blog",
+          description: "The latest industry news, updates, and info",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+        {
+          title: "Company",
+          description: "Our mission is to innovate and empower the world",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+        {
+          title: "Careers",
+          description: "Browse job listing and discover our workspace",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+        {
+          title: "Support",
+          description:
+            "Get in touch with our support team or visit our community forums",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+      ],
+    },
+    {
+      title: "Resources",
+      url: "#",
+      items: [
+        {
+          title: "Help Center",
+          description: "Get all the answers you need right here",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+        {
+          title: "Contact Us",
+          description: "We are here to help you with any questions you have",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+        {
+          title: "Status",
+          description: "Check the current status of our services and APIs",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+        {
+          title: "Terms of Service",
+          description: "Our terms and conditions for using our services",
+          icon: <div className="size-5 shrink-0" />,
+          url: "#",
+        },
+      // ],
+    },
+  ], className
+}: FaqProps) => {
+  return (
+    <div className="mx-auto max-w-screen-xl px-6 py-12 sm:py-14">
+      <h2 className="text-center text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
+        Our Plans
+      </h2>
+      <p className="text-muted-foreground mt-5 text-center text-lg tracking-normal text-balance sm:text-2xl">
+        Choose the plan that fits your needs and get started today
+      </p>
+      <div className="hidden gap-8 sm:flex">
+        <Tabs defaultValue="explore" className="gap-4" orientation="vertical">
+          <div className="flex flex-col gap-4">
+            <TabsList className="bg-background gap-1">
+              {item.map((tab) => (
+                <TabsTrigger
+                  key={tab.value}
+                  value={tab.value}
+                  className="data-[state=active]:bg-primary dark:data-[state=active]:bg-primary data-[state=active]:text-primary-foreground dark:data-[state=active]:text-primary-foreground text-muted-foreground hover:text-background hover:bg-background transition-colors duration-300 hover:bg-primary/90 px-5 py-2 leading-0.5 has-[>svg]:px-4.5 h-11 justify-start gap-1 font-semibold inline-flex items-center whitespace-nowrap rounded-full text-sm transition-all shrink-0 outline-none"
+                >
+                  {tab.name}
+                </TabsTrigger>
+              ))}
+            </TabsList>
+          </div>
+          <div className="flex grow flex-col gap-4">
+            {item.map((tab) => (
+              <TabsContent key={tab.value} value={tab.value}>
+                <p className="text-muted-foreground text-sm">{tab.content}</p>
+              </TabsContent>
+            ))}
+          </div>
+        </Tabs>
+      </div>
+    </div>
+  );
+};
+
+export default {Faq};
