@@ -8,7 +8,11 @@ import Faq from "@/components/faq";
 
 import Footer from "@/components/footer";
 
+import ArticleItemList from "@/components/ArticleListItem";
+import { getCategorisedArticles } from "@/lib/articles";
+
 export default function Home() {
+  const articles = getCategorisedArticles();
   return (
     <div className="">
       <Navbar />
@@ -18,6 +22,16 @@ export default function Home() {
         <Pricing />
         <Testimonials />
         <Faq />
+        <section className="md:grid md:grid-cols-2 flex flex-col gap-10">
+          {articles !== null &&
+            Object.keys(articles).map((article) => (
+              <ArticleItemList
+                category={article}
+                articles={articles[article]}
+                key={article}
+              />
+            ))}
+        </section>
       </main>
       <Footer />
     </div>
