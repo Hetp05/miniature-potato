@@ -19,41 +19,35 @@ const lora = Lora({
   subsets: ["latin"],
   display: "swap",
 });
-// const zodiak = localFont({
-//   src: "../public/fonts/Zodiak-Variable.woff2",
-// });
-
-// const plusJakartaSans = localFont({
-//   src: "../public/fonts/PlusJakartaSans-Variable.woff2",
-// });
 
 export const metadata: Metadata = {
-  // Harp emoji : (🪉)
-  title: "Lyra Inspire - Écrivez de la Poésie Parfaite en Français",
+  title:
+    "Lyra Inspire - Compteur de Syllabes Intelligent pour la Poésie en Français",
   description:
-    "Compteur de syllabes intelligent suivant les règles classiques de versification française. Parfait pour poètes, étudiants et professeurs.",
+    "Découvrez Lyra Inspire, l'outil parfait pour compter les syllabes en poésie française. Idéal pour poètes, étudiants, et enseignants, respectant les règles classiques de versification.",
   keywords: [
-    "compteur de syllabes gratuit",
-    "compteur de syllabes pour poésie",
     "compteur de syllabes français",
-    "compteur de syllabes avec découpe",
-    "meilleur compteur de syllabes",
-    "compter les syllabes pour haïku",
-    "compter les syllabes pour poème",
-    "compter les syllabes pour chansons",
-    "compter les syllabes pour l'apprentissage des langues",
-    "compter les syllabes pour améliorer la prononciation",
+    "compteur de syllabes pour poésie",
+    "compteur de syllabes gratuit",
+    "outil de découpe syllabique",
+    "compteur de syllabes pour poème",
+    "compter les syllabes haïku",
+    "compter les syllabes chanson",
     "application compteur de syllabes",
-    "logiciel de découpe syllabique",
-    "compteur de syllabes pour écrivains",
+    "compteur syllabique pour écrivains",
     "compteur de syllabes pour étudiants",
-    "outil d'analyse de texte syllabique",
+    "compteur syllabique pour professeurs",
+    "compter les syllabes pour apprendre le français",
+    "analyse syllabique pour la poésie",
+    "compteur syllabique classique",
+    "logiciel d'analyse syllabique",
   ],
   metadataBase: new URL("https://lyrainspire.vercel.app"),
   openGraph: {
-    title: "Lyra Inspire - Écrivez de la Poésie Parfaite en Français",
+    title:
+      "Lyra Inspire - Compteur de Syllabes Intelligent pour la Poésie en Français",
     description:
-      "Compteur de syllabes intelligent suivant les règles classiques de versification française. Parfait pour poètes, étudiants et professeurs.",
+      "Lyra Inspire est un compteur de syllabes intelligent qui respecte les règles classiques de la poésie française. Outil idéal pour poètes, étudiants et enseignants.",
     url: "https://lyrainspire.vercel.app",
     siteName: "Lyra Inspire",
     locale: "fr_FR",
@@ -62,21 +56,22 @@ export const metadata: Metadata = {
         url: "https://lyrainspire.vercel.app/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "Lyra Inspire - Écrivez de la Poésie Parfaite en Français",
+        alt: "Lyra Inspire - Outil de Compte de Syllabes pour Poésie",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lyra Inspire - Écrivez de la Poésie Parfaite en Français",
+    title:
+      "Lyra Inspire - Compteur de Syllabes Intelligent pour la Poésie en Français",
     description:
-      "Compteur de syllabes intelligent suivant les règles classiques de versification française. Parfait pour poètes, étudiants et professeurs.",
+      "Lyra Inspire est un outil essentiel pour les poètes et étudiants, permettant un comptage précis des syllabes en respectant la versification française.",
     images: [
       {
         url: "https://lyrainspire.vercel.app/opengraph-image.png",
         width: 1200,
         height: 630,
-        alt: "Lyra Inspire - Écrivez de la Poésie Parfaite en Français",
+        alt: "Lyra Inspire - Compteur de Syllabes pour Poésie",
       },
     ],
   },
