@@ -10,52 +10,43 @@ import {
 
 const features = [
   {
-    icon: Goal,
-    title: "Identify Opportunities",
-    description:
-      "Easily uncover untapped areas to explore and expand your reach effortlessly.",
-  },
-  {
-    icon: BookCheck,
-    title: "Build Authority",
-    description:
-      "Create valuable content that resonates, inspires trust, and positions you as an expert.",
-  },
-  {
     icon: ChartPie,
-    title: "Instant Insights",
+    title: "Analyse Instantanée",
     description:
-      "Gain immediate, actionable insights with a quick glance, enabling fast decision-making.",
+      "Obtenez un retour immédiat pendant l’écriture. Chaque vers est analysé en temps réel pour vous aider à ajuster syllabes.",
   },
-  {
-    icon: Users,
-    title: "Engage with Your Audience",
-    description:
-      "Boost audience engagement with interactive features like polls, quizzes, and forms.",
-  },
+  // {
+  //   icon: Users,
+  //   title: "Fluidité Naturelle",
+  //   description:
+  //     "Un poème bien rythmé se lit et s’écoute naturellement. Lyre vous aide à créer des vers clairs, équilibrés et agréables à entendre.",
+  // },
   {
     icon: FolderSync,
-    title: "Automate Your Workflow",
-    description:
-      "Streamline your processes by automating repetitive tasks, saving time and reducing effort.",
+    title: "Laissez les règles travailler pour vous",
+    description: "Plus besoin de compter manuellement ou de douter.",
   },
   {
     icon: Zap,
-    title: "Accelerate Growth",
+    title: "Progressez plus vite",
     description:
-      "Supercharge your growth by implementing strategies that drive results quickly and efficiently.",
+      "Que vous soyez étudiant, enseignant ou passionné, développez votre maîtrise de la poésie française plus rapidement, avec confiance.",
   },
 ];
 
 const Features = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center">
+    <div
+      className="min-h-screen flex items-center justify-center"
+      id="features"
+    >
       <div className="max-w-(--breakpoint-lg) w-full py-10 px-6">
         <h2 className="text-5xl font-semibold text-center tracking-[-0.03em]">
-          Strengthen Your Strategy
+          Structure & Rythme
         </h2>
         <p className="mt-2.5 text-xl text-center text-muted-foreground">
-          Enhance your strategy with intelligent tools designed for success.
+          Renforcez la structure de vos vers en respectant le rythme, les coupes
+          et les règles fondamentales de la versification française.
         </p>
         <div className="mt-10 w-full mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-8">
           {features.map((feature) => (
@@ -72,9 +63,9 @@ const Features = () => {
                   {feature.description}
                 </p>
               </CardHeader>
-              <CardContent className="mt-auto px-0 pb-0">
+              {/*<CardContent className="mt-auto px-0 pb-0">
                 <div className="bg-muted h-40 ml-6 rounded-tl-xl" />
-              </CardContent>
+              </CardContent>*/}
             </Card>
           ))}
         </div>

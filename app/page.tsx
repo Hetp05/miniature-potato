@@ -8,18 +8,21 @@ import Faq from "@/components/faq";
 import Blog from "@/components/blog";
 
 import Footer from "@/components/footer";
+import { DotBackground } from "@/components/backgrounds/DotBackground";
 
 export default function Home() {
   return (
-    <div className="">
+    <div>
       <Navbar />
+      <DotBackground />
       <main className="min-h-screen w-full flex-col items-center justify-between py-32 px-16 bg-background sm:items-start">
         <Hero />
+
         <Features />
+        <Blog />
         <Pricing />
         <Testimonials />
-        <Faq />
-        <Blog />
+        {/*<Faq />*/}
       </main>
       <Footer />
     </div>

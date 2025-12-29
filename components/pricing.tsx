@@ -22,61 +22,64 @@ const tooltipContent = {
 const YEARLY_DISCOUNT = 20;
 const plans = [
   {
-    name: "Starter",
-    price: 20,
-    description:
-      "Get 20 AI-generated portraits with 2 unique styles and filters.",
+    name: "Gratuit",
+    price: 0,
+    description: "Pour les étudiants et amateurs.",
     features: [
-      { title: "5 hours turnaround time" },
-      { title: "20 AI portraits" },
-      { title: "Choice of 2 styles", tooltip: tooltipContent.styles },
-      { title: "Choice of 2 filters", tooltip: tooltipContent.filters },
-      { title: "2 retouch credits", tooltip: tooltipContent.credits },
+      { title: "Comptage syllabique illimité" },
+      { title: "Analyse de base" },
+      // { title: "Choice of 2 styles", tooltip: tooltipContent.styles },
+      // { title: "Choice of 2 filters", tooltip: tooltipContent.filters },
+      // { title: "2 retouch credits", tooltip: tooltipContent.credits },
     ],
-    buttonText: "Get 20 portraits in 5 hours",
-  },
-  {
-    name: "Advanced",
-    price: 40,
-    isRecommended: true,
-    description:
-      "Get 50 AI-generated portraits with 5 unique styles and filters.",
-    features: [
-      { title: "3 hours turnaround time" },
-      { title: "50 AI portraits" },
-      { title: "Choice of 5 styles", tooltip: tooltipContent.styles },
-      { title: "Choice of 5 filters", tooltip: tooltipContent.filters },
-      { title: "5 retouch credits", tooltip: tooltipContent.credits },
-    ],
-    buttonText: "Get 50 portraits in 3 hours",
+    buttonText: "Commencer Gratuitement",
     isPopular: true,
   },
-  {
-    name: "Premium",
-    price: 80,
-    description:
-      "Get 100 AI-generated portraits with 10 unique styles and filters.",
-    features: [
-      { title: "1-hour turnaround time" },
-      { title: "100 AI portraits" },
-      { title: "Choice of 10 styles", tooltip: tooltipContent.styles },
-      { title: "Choice of 10 filters", tooltip: tooltipContent.filters },
-      { title: "10 retouch credits", tooltip: tooltipContent.credits },
-    ],
-    buttonText: "Get 100 portraits in 1 hour",
-  },
+  // {
+  //   name: "Advanced",
+  //   price: 40,
+  //   isRecommended: true,
+  //   description:
+  //     "Get 50 AI-generated portraits with 5 unique styles and filters.",
+  //   features: [
+  //     { title: "3 hours turnaround time" },
+  //     { title: "50 AI portraits" },
+  //     { title: "Choice of 5 styles", tooltip: tooltipContent.styles },
+  //     { title: "Choice of 5 filters", tooltip: tooltipContent.filters },
+  //     { title: "5 retouch credits", tooltip: tooltipContent.credits },
+  //   ],
+  //   buttonText: "Get 50 portraits in 3 hours",
+  //   isPopular: true,
+  // },
+  // {
+  //   name: "Premium",
+  //   price: 80,
+  //   description:
+  //     "Get 100 AI-generated portraits with 10 unique styles and filters.",
+  //   features: [
+  //     { title: "1-hour turnaround time" },
+  //     { title: "100 AI portraits" },
+  //     { title: "Choice of 10 styles", tooltip: tooltipContent.styles },
+  //     { title: "Choice of 10 filters", tooltip: tooltipContent.filters },
+  //     { title: "10 retouch credits", tooltip: tooltipContent.credits },
+  //   ],
+  //   buttonText: "Get 100 portraits in 1 hour",
+  // },
 ];
 
 const Pricing = () => {
   const [selectedBillingPeriod, setSelectedBillingPeriod] = useState("monthly");
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center py-12 px-6">
+    <div
+      className="min-h-screen flex flex-col items-center justify-center py-12 px-6"
+      id="pricing"
+    >
       <h2 className="text-5xl font-semibold text-center tracking-[-0.03em]">
-        Our Plans
+        NoPlan
       </h2>
       <p className="mt-3 text-xl text-center text-muted-foreground">
-        Choose the plan that fits your needs and get started today
+        Choisissez le plan qui correspond à vos besoins
       </p>
 
       <Tabs
@@ -99,7 +102,7 @@ const Pricing = () => {
           </TabsTrigger>
         </TabsList>
       </Tabs>
-      <div className="mt-12 max-w-(--breakpoint-lg) mx-auto grid grid-cols-1 lg:grid-cols-3 items-center gap-8">
+      <div className="mt-12 max-w-(--breakpoint-lg) mx-auto grid grid-cols-1 lg:grid-cols-1 items-center gap-8">
         {plans.map((plan) => (
           <div
             key={plan.name}
@@ -109,7 +112,7 @@ const Pricing = () => {
           >
             {plan.isPopular && (
               <Badge className="absolute top-0 right-1/2 translate-x-1/2 -translate-y-1/2">
-                Most Popular
+                Plus Populaire
               </Badge>
             )}
             <h3 className="text-lg font-medium">{plan.name}</h3>
@@ -139,14 +142,14 @@ const Pricing = () => {
                 <li key={feature.title} className="flex items-start gap-1.5">
                   <CircleCheck className="h-4 w-4 mt-1 text-green-600" />
                   {feature.title}
-                  {feature.tooltip && (
+                  {/*{feature.tooltip && (
                     <Tooltip>
                       <TooltipTrigger className="cursor-help">
                         <CircleHelp className="h-4 w-4 mt-1 text-gray-500" />
                       </TooltipTrigger>
                       <TooltipContent>{feature.tooltip}</TooltipContent>
                     </Tooltip>
-                  )}
+                  )}*/}
                 </li>
               ))}
             </ul>

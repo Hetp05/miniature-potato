@@ -37,7 +37,10 @@ const faq = [
 
 const FAQ = () => {
   return (
-    <div className="min-h-screen flex items-center justify-center px-6 py-12">
+    <div
+      className="min-h-screen flex items-center justify-center px-6 py-12"
+      id="faq"
+    >
       <div className="w-full max-w-2xl">
         <h2 className="text-5xl font-semibold text-center tracking-[-0.03em]">
           Frequently Asked Questions
