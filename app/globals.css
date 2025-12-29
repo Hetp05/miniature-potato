@@ -182,9 +182,52 @@
     --shadow-xl: var(--shadow-xl);
     --shadow-2xl: var(--shadow-2xl);
 }
+.article {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    letter-spacing: 0.025em;
+}
 
-body {
-    background: var(--background);
-    color: var(--foreground);
-    font-family: Arial, Helvetica, sans-serif;
+.article > h1 {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    text-align: center;
+}
+
+.article > h2 {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+}
+
+.article > ol {
+    display: flex;
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
+    flex-direction: column;
+    list-style-type: decimal;
+}
+
+.article > ul {
+    display: flex;
+    margin-left: 2.5rem;
+    margin-right: 2.5rem;
+    flex-direction: column;
+    list-style-type: disc;
+}
+
+.article > pre {
+    padding: 1.25rem;
+}
+
+.article > blockquote {
+    padding-left: 1.25rem;
+    border-left-width: 2px;
+    font-style: italic;
+}
+
+.article > p > img {
+    width: 50%;
 }

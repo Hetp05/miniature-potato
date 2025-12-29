@@ -39,17 +39,17 @@ const FAQ = () => {
   return (
     <div className="min-h-screen flex items-center justify-center px-6 py-12">
       <div className="w-full max-w-2xl">
-        <h2 className="text-4xl leading-[1.15]! font-semibold tracking-[-0.03em]">
+        <h2 className="text-5xl font-semibold text-center tracking-[-0.03em]">
           Frequently Asked Questions
         </h2>
-        <p className="mt-2 text-xl text-muted-foreground">
+        <p className="mt-2.5 text-xl text-center text-muted-foreground">
           Quick answers to common questions about our products and services.
         </p>
 
         <Accordion
           type="single"
           collapsible
-          className="mt-8 sm:mt-10 space-y-4"
+          className="mt-8 sm:mt-10 space-y-4 border-0 w-full"
           defaultValue="question-0"
         >
           {faq.map(({ question, answer }, index) => (
@@ -62,7 +62,7 @@ const FAQ = () => {
                 <AccordionPrimitive.Trigger
                   className={cn(
                     "flex flex-1 items-center justify-between pt-4 pb-3 font-semibold tracking-tight transition-all hover:underline [&[data-state=open]>svg]:rotate-45",
-                    "text-start text-lg"
+                    "text-start text-lg",
                   )}
                 >
                   {question}

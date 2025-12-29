@@ -1,5 +1,5 @@
 import Link from "next/link";
-// import { ArrowLeftIcon } from "@heroicons/react/24/solid"
+import { ArrowLeftIcon } from "lucide-react";
 import { getArticleData } from "@/lib/articles";
 
 export const dynamicParams = true; // true | false
@@ -10,14 +10,17 @@ const Article = async ({ params }: { params: Promise<{ slug: string }> }) => {
   const articleData = await getArticleData(slug);
 
   return (
-    <section className="mx-auto w-10/12 md:w-1/2 mt-20 flex flex-col gap-5">
-      <div className="flex justify-between font-poppins">
-        <Link href={"/"} className="flex flex-row gap-1 place-items-center">
-          {/*<ArrowLeftIcon width={20} />*/}
+    <section className="min-h-screen w-full flex-col items-center justify-between py-6 px-16 bg-background sm:items-start">
+      <main className="flex flex-row gap-5 justify-between mb-8">
+        <Link
+          href={"/"}
+          className="flex flex-row gap-1 place-items-center hover:underline"
+        >
+          <ArrowLeftIcon className="w-7 h-7 pt-1" />
           <p>back to home</p>
         </Link>
         <p>{articleData.date.toString()}</p>
-      </div>
+      </main>
       <article
         className="article"
         dangerouslySetInnerHTML={{ __html: articleData.contentHtml }}

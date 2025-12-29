@@ -5,8 +5,8 @@ import { NavigationSheet } from "@/components/navigation-sheet";
 
 const Navbar = () => {
   return (
-    <nav className="h-16 bg-background border-b">
-      <div className="h-full flex items-center justify-between max-w-(--breakpoint-xl) mx-auto px-4 sm:px-6 lg:px-8">
+    <nav className="h-16 bg-background border-b z-20 fixed w-full">
+      <div className="h-full flex items-center justify-between max-w-(--breakpoint-xl) mx-auto px-4 sm:px-6 lg:px-12">
         <Logo />
 
         {/* Desktop Menu */}

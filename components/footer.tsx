@@ -38,11 +38,10 @@ const footerLinks = [
 
 const Footer = () => {
   return (
-    <div className="min-h-screen flex flex-col">
-      <div className="grow bg-muted" />
+    <div className="flex flex-col">
       <footer className="border-t">
         <div className="max-w-(--breakpoint-xl) mx-auto">
-          <div className="py-12 flex flex-col sm:flex-row items-start justify-between gap-x-8 gap-y-10 px-6 xl:px-0">
+          <div className="py-12 flex flex-col sm:flex-row items-start justify-between gap-x-8 gap-y-10 px-12 xl:px-0">
             <div>
               {/* Logo */}
               <svg
@@ -87,7 +86,7 @@ const Footer = () => {
             </div>
           </div>
           <Separator />
-          <div className="py-8 flex flex-col-reverse sm:flex-row items-center justify-between gap-x-2 gap-y-5 px-6 xl:px-0">
+          <div className="py-8 flex flex-col-reverse sm:flex-row items-center justify-between gap-x-2 gap-y-5 px-12 xl:px-0">
             {/* Copyright */}
             <span className="text-muted-foreground">
               &copy; {new Date().getFullYear()}{" "}

@@ -51,10 +51,10 @@ const Features = () => {
   return (
     <div className="min-h-screen flex items-center justify-center">
       <div className="max-w-(--breakpoint-lg) w-full py-10 px-6">
-        <h2 className="text-4xl md:text-[2.5rem] md:leading-[1.2] font-semibold tracking-[-0.03em] sm:max-w-xl text-pretty">
+        <h2 className="text-5xl font-semibold text-center tracking-[-0.03em]">
           Strengthen Your Strategy
         </h2>
-        <p className="mt-2 text-muted-foreground text-lg sm:text-xl">
+        <p className="mt-2.5 text-xl text-center text-muted-foreground">
           Enhance your strategy with intelligent tools designed for success.
         </p>
         <div className="mt-10 w-full mx-auto grid md:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-8">
